@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UFT-8">
+        <meta name="viewport"content="width=device-width,initial-scale=1.0">
+        <title>localstorage</title>
+        <link rel="stylesheet"type="text/css" href="./cal1.css"></link>
+        </head>
+        <body>
+        <div class="container">
+            <div class="box">
+        <div class="calc-box">
+    <h2>🧮 calculator</h2>
+    <input id="num1" type="number" placeholder="Enter first number"><br>
+    <input id="num2" type="number" placeholder="Enter second number"><br>
+    <div>
+      <button onclick="calc('+')">+</button>
+      <button onclick="calc('-')">−</button>
+      <button onclick="calc('*')">×</button>
+      <button onclick="calc('/')">÷</button>
+    </div>
+    <p id="result"></p>
+  </div>
+  <div class="history-box">
+    <h2>📜 History</h2>
+    <ul id="historyList"></ul>
+    <button class="clear-btn" onclick="clearHistory()">Clear History</button>
+  </div>
+</div>
+<script src="./cal1.js"></script>
+</body>
+</html>
+
